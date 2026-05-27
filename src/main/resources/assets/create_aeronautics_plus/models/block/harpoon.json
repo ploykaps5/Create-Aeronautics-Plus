@@ -1,0 +1,14 @@
+{
+  "loader": "neoforge:composite",
+  "children": {
+    "base": {
+      "parent": "create_aeronautics_plus:block/harpoon_base"
+    },
+    "body": {
+      "parent": "create_aeronautics_plus:block/harpoon_body"
+    },
+    "projectile": {
+      "parent": "create_aeronautics_plus:block/harpoon_projectile"
+    }
+  }
+}

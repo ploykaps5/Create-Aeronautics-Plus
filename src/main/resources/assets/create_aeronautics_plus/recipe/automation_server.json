@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ICI",
+    "RLR",
+    "ICI"
+  ],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "C": {"item": "minecraft:copper_ingot"},
+    "R": {"item": "minecraft:redstone"},
+    "L": {"item": "minecraft:comparator"}
+  },
+  "result": {
+    "id": "create_aeronautics_plus:automation_server",
+    "count": 1
+  }
+}

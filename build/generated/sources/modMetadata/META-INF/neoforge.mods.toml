@@ -1,0 +1,46 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "create_aeronautics_plus"
+version = "1.0.0"
+displayName = "Create Aeronautics Plus"
+authors = ""
+description = ''''''
+[[dependencies."create_aeronautics_plus"]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+[[dependencies."create_aeronautics_plus"]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+# Create
+[[dependencies."create_aeronautics_plus"]]
+modId = "create"
+type = "required"
+versionRange = "[6.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+# Create Aeronautics
+[[dependencies."create_aeronautics_plus"]]
+modId = "simulated"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+# JourneyMap (опциональная)
+[[dependencies."create_aeronautics_plus"]]
+modId = "journeymap"
+type = "optional"
+versionRange = "[1.21.1-6.0.0-beta.1,)"
+ordering = "AFTER"
+side = "CLIENT"

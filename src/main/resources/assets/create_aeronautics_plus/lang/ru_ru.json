@@ -1,0 +1,17 @@
+{
+  "itemGroup.create_aeronautics_plus": "Create Aeronautics Plus",
+
+  "item.create_aeronautics_plus.electric_adhesive": "Электрический клей",
+  "item.create_aeronautics_plus.destination_configurator": "Установщик пункта назначения",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.name": "Метка: %s",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.coords": "Координаты: %d, %d, %d",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.dim": "Измерение: %s",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.empty": "Точка не задана. Нажмите ПКМ на метку JourneyMap.",
+
+  "block.create_aeronautics_plus.harpoon": "Гарпун",
+  "block.create_aeronautics_plus.sticky_harpoon": "Липкий гарпун",
+  "block.create_aeronautics_plus.speedometer": "Спидометр",
+  "block.create_aeronautics_plus.automation_server": "Сервер автоматизации",
+  "block.create_aeronautics_plus.analog_inverter": "Аналоговый инвертор",
+  "block.create_aeronautics_plus.rotation_limiter": "Ограничитель поворота"
+}

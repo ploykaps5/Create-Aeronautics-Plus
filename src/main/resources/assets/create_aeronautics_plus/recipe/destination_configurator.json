@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GCG",
+    " R "
+  ],
+  "key": {
+    "G": {"item": "minecraft:gold_ingot"},
+    "C": {"item": "minecraft:compass"},
+    "R": {"item": "minecraft:redstone"}
+  },
+  "result": {
+    "id": "create_aeronautics_plus:destination_configurator",
+    "count": 1
+  }
+}

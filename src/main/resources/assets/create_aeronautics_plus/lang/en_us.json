@@ -1,0 +1,18 @@
+{
+  "itemGroup.create_aeronautics_plus": "Create Aeronautics Plus",
+
+  "item.create_aeronautics_plus.electric_adhesive": "Electric Adhesive",
+  "item.create_aeronautics_plus.destination_configurator": "Destination Configurator",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.name": "Waypoint: %s",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.coords": "Coords: %d, %d, %d",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.dim": "Dimension: %s",
+  "item.create_aeronautics_plus.destination_configurator.tooltip.empty": "No destination set. Right-click a JourneyMap waypoint.",
+
+
+  "block.create_aeronautics_plus.analog_inverter": "Analog Inverter",
+  "block.create_aeronautics_plus.harpoon": "Harpoon",
+  "block.create_aeronautics_plus.sticky_harpoon": "Sticky Harpoon",
+  "block.create_aeronautics_plus.speedometer": "Speedometer",
+  "block.create_aeronautics_plus.automation_server": "Automation Server",
+  "block.create_aeronautics_plus.rotation_limiter": "Rotation Limiter"
+}

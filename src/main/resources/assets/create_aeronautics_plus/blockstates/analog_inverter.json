@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "create_aeronautics_plus:block/analog_inverter" },
+    "facing=south": { "model": "create_aeronautics_plus:block/analog_inverter", "y": 180 },
+    "facing=east":  { "model": "create_aeronautics_plus:block/analog_inverter", "y": 90 },
+    "facing=west":  { "model": "create_aeronautics_plus:block/analog_inverter", "y": 270 }
+  }
+}

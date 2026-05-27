@@ -1,0 +1,58 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.harpoon.idle": {
+      "loop": true,
+      "animation_length": 0.001,
+      "bones": {}
+    },
+    "animation.harpoon.fire": {
+      "loop": false,
+      "animation_length": 0.5,
+      "bones": {
+        "spear": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.5": [0, 0, 16]
+          }
+        }
+      }
+    },
+    "animation.harpoon.retract": {
+      "loop": false,
+      "animation_length": 0.5,
+      "bones": {
+        "spear": {
+          "position": {
+            "0.0": [0, 0, 16],
+            "0.5": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.harpoon.reel_fire": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "reel": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "1.0": [360, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.harpoon.reel_retract": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "reel": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "1.0": [-360, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north,fired=false": { "model": "create_aeronautics_plus:block/sticky_harpoon" },
+    "facing=south,fired=false": { "model": "create_aeronautics_plus:block/sticky_harpoon", "y": 180 },
+    "facing=east,fired=false":  { "model": "create_aeronautics_plus:block/sticky_harpoon", "y": 90 },
+    "facing=west,fired=false":  { "model": "create_aeronautics_plus:block/sticky_harpoon", "y": 270 },
+    "facing=up,fired=false":    { "model": "create_aeronautics_plus:block/sticky_harpoon", "x": -90 },
+    "facing=down,fired=false":  { "model": "create_aeronautics_plus:block/sticky_harpoon", "x": 90 },
+    "facing=north,fired=true":  { "model": "create_aeronautics_plus:block/sticky_harpoon" },
+    "facing=south,fired=true":  { "model": "create_aeronautics_plus:block/sticky_harpoon", "y": 180 },
+    "facing=east,fired=true":   { "model": "create_aeronautics_plus:block/sticky_harpoon", "y": 90 },
+    "facing=west,fired=true":   { "model": "create_aeronautics_plus:block/sticky_harpoon", "y": 270 },
+    "facing=up,fired=true":     { "model": "create_aeronautics_plus:block/sticky_harpoon", "x": -90 },
+    "facing=down,fired=true":   { "model": "create_aeronautics_plus:block/sticky_harpoon", "x": 90 }
+  }
+}

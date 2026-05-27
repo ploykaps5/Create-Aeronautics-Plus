@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c5b6efd4-da59-4d26-9fc2-8eb3441fff75" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Create Aeronautics Plus" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3EC1gyvlAQsojdJWoMlUpJJoRRs" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.D:/ProjectPrograming/Java/MinecraftMods/Create Aeronautics Plus [wrapper].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "settings.editor.selected.configurable": "project.kotlinCompiler"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.Client">
+    <configuration name="Client" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="Create_Aeronautics_Plus.main" />
+      <option name="PROGRAM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\clientRunProgramArgs.txt&quot;" />
+      <option name="VM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\clientRunVmArgs.txt&quot; &quot;-Dfml.modFolders=create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\classes\\java\\main;create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\resources\\main&quot;" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Data" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="Create_Aeronautics_Plus.main" />
+      <option name="PROGRAM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\dataRunProgramArgs.txt&quot;" />
+      <option name="VM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\dataRunVmArgs.txt&quot; &quot;-Dfml.modFolders=create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\classes\\java\\main;create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\resources\\main&quot;" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GameTestServer" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="Create_Aeronautics_Plus.main" />
+      <option name="PROGRAM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\gameTestServerRunProgramArgs.txt&quot;" />
+      <option name="VM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\gameTestServerRunVmArgs.txt&quot; &quot;-Dfml.modFolders=create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\classes\\java\\main;create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\resources\\main&quot;" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Server" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="Create_Aeronautics_Plus.main" />
+      <option name="PROGRAM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\serverRunProgramArgs.txt&quot;" />
+      <option name="VM_PARAMETERS" value="&quot;@D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\moddev\\serverRunVmArgs.txt&quot; &quot;-Dfml.modFolders=create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\classes\\java\\main;create_aeronautics_plus%%D:\\ProjectPrograming\\Java\\MinecraftMods\\Create Aeronautics Plus\\build\\resources\\main&quot;" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="mcdev-temp-root" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="mcdev-temp-root" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c5b6efd4-da59-4d26-9fc2-8eb3441fff75" name="Changes" comment="" />
+      <created>1779667852670</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779667852670</updated>
+    </task>
+    <servers />
+  </component>
+</project>

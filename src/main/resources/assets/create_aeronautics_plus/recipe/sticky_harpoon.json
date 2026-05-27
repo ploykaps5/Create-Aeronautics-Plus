@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AHA"
+  ],
+  "key": {
+    "A": {"item": "create_aeronautics_plus:electric_adhesive"},
+    "H": {"item": "create_aeronautics_plus:harpoon"}
+  },
+  "result": {
+    "id": "create_aeronautics_plus:sticky_harpoon",
+    "count": 1
+  }
+}

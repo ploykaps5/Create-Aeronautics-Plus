@@ -1,0 +1,10 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.speedometer.idle": {
+      "loop": true,
+      "animation_length": 0.001,
+      "bones": {}
+    }
+  }
+}
